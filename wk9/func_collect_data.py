@@ -1,5 +1,4 @@
-# DS4B 101-P: PYTHON FOR DATA SCIENCE AUTOMATION ----
-# SQL DATABASES (Module 2): Build function collect_data() ----
+# Build function collect_data() ----
 
 # IMPORTS ----
 
@@ -87,4 +86,4 @@ def collect_data(conn_string = "sqlite:///wk8/bike_orders_database.sqlite"):
 
     return df
 
-"end of function"
+# "end of function"
